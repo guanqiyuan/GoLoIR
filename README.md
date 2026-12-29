@@ -1,12 +1,12 @@
 <h1 align="center">GoLoIR: A Global-to-Local Image Restoration Agent with Closed-Loop Mixture-of-Skills Evolution</h1>
 
 <p align="center">
-  <a href=""><b>Qiyuan Guan</b></a> &nbsp;|&nbsp;
-  <a href=""><b>Xiang Chen</b></a> &nbsp;|&nbsp;
-  <a href=""><b>Jinshan Pan</b></a>
+  <a href=""><b>Qiyuan Guan</b></a><sup>1</sup> &nbsp;|&nbsp;
+  <a href=""><b>Xiang Chen</b></a><sup>1</sup> &nbsp;|&nbsp;
+  <a href=""><b>Jinshan Pan</b></a><sup>1,+</sup>
 </p>
 
-<p align="center"> Nanjing University of Science and Technology </p>
+<p align="center"><sup>1</sup> Nanjing University of Science and Technology </p>
 
 
 <p align="center">
